@@ -23,7 +23,7 @@ The Worker is already deployed and the `AUTH_PASSWORD` secret is set. The
 remaining step is on the VM:
 
 ```
-git clone https://github.com/reloru/Cloud-Player /opt/cloud-player
+git clone https://github.com/Rel0ru/Cloud-Player /opt/cloud-player
 MUSIC_DIR=/music python3 /opt/cloud-player/vm-api/music_api.py
 ```
 

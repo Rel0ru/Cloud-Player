@@ -10,7 +10,7 @@
 
 [Unit]
 Description=Cloud Player music API
-Documentation=https://github.com/reloru/Cloud-Player
+Documentation=https://github.com/Rel0ru/Cloud-Player
 After=network-online.target
 Wants=network-online.target
 
